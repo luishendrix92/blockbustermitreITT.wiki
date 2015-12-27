@@ -1,7 +1,7 @@
 Welcome to the blockbustermitre wiki!
 
-1. [Example](#Lol)
-2. [Example2](#This)
+1. [Example](#lol)
+2. [Example2](#this)
 
 ## Lol
 To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
